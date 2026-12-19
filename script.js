@@ -4,6 +4,10 @@
    (the ID is the part after v= in a YouTube link, or after /shorts/)
    DECK_URL: path or link to your strategy deck PDF, e.g. "assets/strategy-deck.pdf" */
 const VIDEOS = [
+  {id:"sLByhEpQLc8", title:"The Proposal"},
+  {id:"bIRUONNt6Uc", title:"Curious Eyes"},
+  {id:"qVMtV5XIWhw", title:"Sample Short", short:true},
+];
   // {id:"dQw4w9WgXcQ", title:"Example video"},
 ];
 const DECK_URL = "";
