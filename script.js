@@ -27,3 +27,18 @@ if (DECK_URL) {
 const toTop = document.getElementById("top");
 addEventListener("scroll", () => toTop.classList.toggle("show", scrollY > 600), {passive:true});
 toTop.onclick = () => scrollTo({top:0});
+
+/* Clients banner: repeat the logos so the strip never runs out */
+const track = document.querySelector(".track");
+if (track) {
+  const originals = [...track.children];
+  for (let i = 0; i < 3; i++) {
+    originals.forEach(li => {
+      const copy = li.cloneNode(true);
+      copy.classList.add("dup");
+      copy.setAttribute("aria-hidden", "true");
+      copy.querySelectorAll("img").forEach(img => { img.alt = ""; img.loading = "eager"; });
+      track.appendChild(copy);
+    });
+  }
+}
