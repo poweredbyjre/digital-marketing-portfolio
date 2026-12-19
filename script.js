@@ -18,7 +18,10 @@ else {
     const b = document.createElement("button");
     b.className = "vid" + (v.short ? " short" : ""); b.setAttribute("aria-label", "Play video: " + v.title);
     b.innerHTML = '<img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span></span>';
-    b.onclick = () => { b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0" title="' + v.title + '" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'; b.onclick = null; };
+    b.onclick = () => {
+  b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0&playsinline=1" title="' + v.title + '" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+  b.onclick = null;
+};
     list.appendChild(b);
   });
 }
