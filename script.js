@@ -9,7 +9,6 @@ const VIDEOS = [
   {id:"qVMtV5XIWhw", title:"Sample Short", short:true},
 ];
   // {id:"dQw4w9WgXcQ", title:"Example video"},
-];
 const DECK_URL = "";
 /* ===================== */
 const list = document.getElementById("video-list");
