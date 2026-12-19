@@ -6,7 +6,7 @@
 const VIDEOS = [
   {id:"sLByhEpQLc8", title:"The Proposal"},
   {id:"bIRUONNt6Uc", title:"Curious Eyes"},
-  {id:"qVMtV5XIWhw", title:"Sample Short", short:true},
+  {id:"fhKrsJ_goHQ", title:"EC VNC"},
 ];
   // {id:"dQw4w9WgXcQ", title:"Example video"},
 const DECK_URL = "";
